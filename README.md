@@ -6,17 +6,20 @@ Focus: MCP servers, LLM CI, offline retrieval. Python, PyPI-published, test-driv
 
 ## Open Source
 
-**1. [agent-context-bridge](https://github.com/shenn667/agent-context-bridge)** — MCP server for agent context management.
-PyPI 0.3.2. 92 tests passing. 98.7% token reduction. Listed on the [official MCP Registry](https://registry.modelcontextprotocol.io/) (`io.github.shenn667/agent-context-bridge`) and [Glama](https://glama.ai/mcp/servers/shenn667/agent-context-bridge) (Discovery 92%).
+**1. [agent-context-bridge](https://github.com/shenn667/agent-context-bridge)** — Inter-agent memory and context bridge (atomic 0600 persistence, XDG state, rejected_patches, MCP readonly).
+PyPI 0.4.0. Listed on the [official MCP Registry](https://registry.modelcontextprotocol.io/) (`io.github.shenn667/agent-context-bridge`) and [Glama](https://glama.ai/mcp/servers/shenn667/agent-context-bridge) (Discovery 92%).
 
-**2. [llm-eval-ci](https://github.com/shenn667/llm-eval-ci)** — CI gate for LLMs and agents.
-PyPI 0.1.2. 159 tests passing. 100% check coverage. Includes check-text CLI. Blocks regressions before merge.
+**2. [llm-eval-ci](https://github.com/shenn667/llm-eval-ci)** — Deterministic offline CI gates for LLMs (atomic append-only audit, secret redaction, fail-open OTLP).
+PyPI 0.2.0. Includes check-text CLI. Blocks regressions before merge.
 
-**3. [cited-rag](https://github.com/shenn667/cited-rag)** — Offline hybrid RAG (BM25 + TF-IDF + RRF) with citations.
-PyPI 0.1.1. 70 tests passing. Recall@5 = 1.00, MRR = 0.93. Refusal 12/12. No external API required.
+**3. [cited-rag](https://github.com/shenn667/cited-rag)** — Local cited RAG, zero hallucination by design (continuous progress score, rejection memory, SHA-256 circuit-breaker, index best-snapshot restore).
+PyPI 0.2.0. Offline hybrid RAG (BM25 + TF-IDF + RRF) with citations. No external API required.
 
-**4. [claude-verified-agent](https://github.com/shenn667/claude-verified-agent)** — End-to-end showcase: verified agent loop (context → cited answer → PII/injection gate).
-48 contract & banking tests + 4 CI gates green in CI. Offline demo, no API key required.
+**4. [claude-verified-agent](https://github.com/shenn667/claude-verified-agent)** — End-to-end verified agent combining all 3 pillars (watchdog wrapper, 3-trial verifier, action_gate exit codes).
+PyPI 0.2.0. Offline demo, no API key required.
+
+**5. [secops-brain-rag](https://github.com/shenn667/secops-brain-rag)** — RBAC-filtered SecOps RAG with secret redaction, fail-closed timeout, and OTLP telemetry.
+PyPI 0.1.0.
 
 ## Benchmarks, Registry & Writing
 
